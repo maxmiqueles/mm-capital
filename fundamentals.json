@@ -5,7 +5,7 @@
   "forwardPE": 15.014163,
   "returnOnEquity": 0.12165,
   "profitMargins": 0.21240999,
-  "dividendYield": 2.26,
+  "dividendYield": 2.2,
   "beta": 0.54,
   "currentPrice": 116.3
  },
@@ -25,7 +25,7 @@
   "forwardPE": 7.408272,
   "returnOnEquity": 0.33321998,
   "profitMargins": 0.23492001,
-  "dividendYield": 2.55,
+  "dividendYield": 2.39,
   "beta": 0.324,
   "currentPrice": 41.91
  },
@@ -35,7 +35,7 @@
   "forwardPE": 18.931366,
   "returnOnEquity": 0.11063,
   "profitMargins": 0.086899996,
-  "dividendYield": 4.3,
+  "dividendYield": 4.08,
   "beta": 1.466,
   "currentPrice": 132.31
  },
@@ -45,7 +45,7 @@
   "forwardPE": 16.965446,
   "returnOnEquity": 0.098409995,
   "profitMargins": 0.28643999,
-  "dividendYield": 2.51,
+  "dividendYield": 2.45,
   "beta": 0.546,
   "currentPrice": 166.95
  },
@@ -55,7 +55,7 @@
   "forwardPE": 12.556565,
   "returnOnEquity": 0.50476,
   "profitMargins": 0.03472,
-  "dividendYield": 4.11,
+  "dividendYield": 4.14,
   "beta": 1.168,
   "currentPrice": 92.65
  },
@@ -105,7 +105,7 @@
   "forwardPE": 15.716651,
   "returnOnEquity": 0.32381,
   "profitMargins": 0.22993,
-  "dividendYield": 4.53,
+  "dividendYield": 4.37,
   "beta": 1.505,
   "currentPrice": 115.67
  },
@@ -115,7 +115,7 @@
   "forwardPE": 12.307782,
   "returnOnEquity": 0.1425,
   "profitMargins": 0.18127,
-  "dividendYield": 1.16,
+  "dividendYield": 1.12,
   "beta": 0.275,
   "currentPrice": 362.98
  },
@@ -125,7 +125,7 @@
   "forwardPE": 7.743338,
   "returnOnEquity": 0.11432,
   "profitMargins": 0.092,
-  "dividendYield": 5.17,
+  "dividendYield": 4.82,
   "beta": 0.66,
   "currentPrice": 27.36
  },
@@ -135,7 +135,7 @@
   "forwardPE": 24.316412,
   "returnOnEquity": 0.16131,
   "profitMargins": 0.63482,
-  "dividendYield": 1.7,
+  "dividendYield": 1.62,
   "beta": 0.168,
   "currentPrice": 321.96
  },
@@ -165,7 +165,7 @@
   "forwardPE": 41.96449,
   "returnOnEquity": 0.35958,
   "profitMargins": 0.03125,
-  "dividendYield": 0.58,
+  "dividendYield": 0.56,
   "beta": 0.823,
   "currentPrice": 1051.81
  },
@@ -181,11 +181,11 @@
  },
  "DELL": {
   "shortName": "Dell Technologies Inc.",
-  "trailingPE": 15.894669,
+  "trailingPE": 15.586425,
   "forwardPE": 10.5842905,
   "returnOnEquity": null,
   "profitMargins": 0.08655,
-  "dividendYield": 0.72,
+  "dividendYield": 0.68,
   "beta": 1.509,
   "currentPrice": 369.71
  },
@@ -195,7 +195,7 @@
   "forwardPE": 19.692951,
   "returnOnEquity": 0.59037,
   "profitMargins": 0.08823,
-  "dividendYield": 2.8,
+  "dividendYield": 2.65,
   "beta": 0.592,
   "currentPrice": 244.86
  },
@@ -205,7 +205,7 @@
   "forwardPE": 17.992361,
   "returnOnEquity": 0.10099,
   "profitMargins": 0.16158001,
-  "dividendYield": 3.46,
+  "dividendYield": 3.36,
   "beta": 0.296,
   "currentPrice": 129.14
  },
@@ -225,7 +225,7 @@
   "forwardPE": 9.990631,
   "returnOnEquity": 0.18756,
   "profitMargins": 0.19597,
-  "dividendYield": 5.87,
+  "dividendYield": 5.74,
   "beta": 0.522,
   "currentPrice": 64.84
  },
@@ -245,7 +245,7 @@
   "forwardPE": 18.487286,
   "returnOnEquity": 0.10058,
   "profitMargins": 0.16670999,
-  "dividendYield": 3.53,
+  "dividendYield": 3.42,
   "beta": 0.461,
   "currentPrice": 84.62
  },
@@ -255,7 +255,7 @@
   "forwardPE": 32.21151,
   "returnOnEquity": 0.07705,
   "profitMargins": 0.2953,
-  "dividendYield": 4.17,
+  "dividendYield": 4.07,
   "beta": 1.055,
   "currentPrice": 159.13
  },
@@ -265,7 +265,7 @@
   "forwardPE": 12.589694,
   "returnOnEquity": 0.15719,
   "profitMargins": 0.13029,
-  "dividendYield": 1.19,
+  "dividendYield": 1.17,
   "beta": 1.424,
   "currentPrice": 51.18
  },
@@ -275,7 +275,7 @@
   "forwardPE": 15.514853,
   "returnOnEquity": 0.10041001,
   "profitMargins": 0.07485,
-  "dividendYield": 4.18,
+  "dividendYield": 4.06,
   "beta": 0.37,
   "currentPrice": 45.8
  },
@@ -285,7 +285,7 @@
   "forwardPE": 17.732416,
   "returnOnEquity": 0.58608,
   "profitMargins": 0.1301,
-  "dividendYield": 0.33,
+  "dividendYield": 0.34,
   "beta": 1.66,
   "currentPrice": 1191.33
  },
@@ -295,7 +295,7 @@
   "forwardPE": 34.667053,
   "returnOnEquity": 0.12941,
   "profitMargins": 0.32588002,
-  "dividendYield": 4.26,
+  "dividendYield": 4.2,
   "beta": 0.932,
   "currentPrice": 110.4
  },
@@ -305,7 +305,7 @@
   "forwardPE": 30.678898,
   "returnOnEquity": 0.93035007,
   "profitMargins": 0.23542,
-  "dividendYield": 0.5,
+  "dividendYield": 0.49,
   "beta": 1.189,
   "currentPrice": 813.74
  },
@@ -315,7 +315,7 @@
   "forwardPE": 24.92156,
   "returnOnEquity": 0.22379999,
   "profitMargins": 0.25579,
-  "dividendYield": 1.54,
+  "dividendYield": 1.47,
   "beta": 0.873,
   "currentPrice": 285.71
  },
@@ -325,7 +325,7 @@
   "forwardPE": 9.549896,
   "returnOnEquity": 0.23251,
   "profitMargins": 0.15574999,
-  "dividendYield": 2.16,
+  "dividendYield": 2.07,
   "beta": 0.452,
   "currentPrice": 129.28
  },
@@ -335,13 +335,13 @@
   "forwardPE": 18.496565,
   "returnOnEquity": 0.37999,
   "profitMargins": 0.14632,
-  "dividendYield": 3.44,
+  "dividendYield": 3.32,
   "beta": 0.042,
   "currentPrice": 174.74
  },
  "ILC.SN": {
   "shortName": "INVERSIONES LA CONSTRUCCION S.A",
-  "trailingPE": 10.669089,
+  "trailingPE": 10.369755,
   "forwardPE": 19.529633,
   "returnOnEquity": 0.25261,
   "profitMargins": 0.07492,
@@ -365,13 +365,13 @@
   "forwardPE": 41.32944,
   "returnOnEquity": 0.07395,
   "profitMargins": 0.23887,
-  "dividendYield": 4.57,
+  "dividendYield": 4.38,
   "beta": 0.786,
   "currentPrice": 28.29
  },
  "ITAUCL.SN": {
   "shortName": "BANCO ITAU CHILE",
-  "trailingPE": 20.526266,
+  "trailingPE": 20.525915,
   "forwardPE": 12.52499,
   "returnOnEquity": 0.05854,
   "profitMargins": 0.18702,
@@ -385,7 +385,7 @@
   "forwardPE": 22.921984,
   "returnOnEquity": 0.20018,
   "profitMargins": 0.16203,
-  "dividendYield": 2.12,
+  "dividendYield": 2.08,
   "beta": 0.204,
   "currentPrice": 257.76
  },
@@ -395,7 +395,7 @@
   "forwardPE": 28.240496,
   "returnOnEquity": 0.07196,
   "profitMargins": 0.34058997,
-  "dividendYield": 4.57,
+  "dividendYield": 4.47,
   "beta": 0.906,
   "currentPrice": 25.04
  },
@@ -405,7 +405,7 @@
   "forwardPE": 26.621275,
   "returnOnEquity": 0.40592998,
   "profitMargins": 0.28654,
-  "dividendYield": 2.28,
+  "dividendYield": 2.25,
   "beta": 0.262,
   "currentPrice": 94.07
  },
@@ -425,7 +425,7 @@
   "forwardPE": 8.917479,
   "returnOnEquity": 0.03853,
   "profitMargins": 0.0275,
-  "dividendYield": 3.03,
+  "dividendYield": 3.17,
   "beta": 1.381,
   "currentPrice": 63.16
  },
@@ -435,7 +435,7 @@
   "forwardPE": 25.983952,
   "returnOnEquity": 0.17723,
   "profitMargins": 0.19336,
-  "dividendYield": 1.3,
+  "dividendYield": 1.26,
   "beta": 0.663,
   "currentPrice": 508.25
  },
@@ -455,7 +455,7 @@
   "forwardPE": 7.813148,
   "returnOnEquity": 0.12182,
   "profitMargins": 0.040510003,
-  "dividendYield": 5.94,
+  "dividendYield": 5.86,
   "beta": 0.371,
   "currentPrice": 47.13
  },
@@ -465,7 +465,7 @@
   "forwardPE": 37.66957,
   "returnOnEquity": 0.069070004,
   "profitMargins": 0.17427,
-  "dividendYield": 5.21,
+  "dividendYield": 4.97,
   "beta": 0.696,
   "currentPrice": 123.54
  },
@@ -475,7 +475,7 @@
   "forwardPE": 21.068277,
   "returnOnEquity": null,
   "profitMargins": 0.32377,
-  "dividendYield": 2.76,
+  "dividendYield": 2.69,
   "beta": 0.399,
   "currentPrice": 287.03
  },
@@ -485,7 +485,7 @@
   "forwardPE": 14.963175,
   "returnOnEquity": 0.22623,
   "profitMargins": 0.19393,
-  "dividendYield": 4.34,
+  "dividendYield": 4.24,
   "beta": 0.652,
   "currentPrice": 48.09
  },
@@ -495,7 +495,7 @@
   "forwardPE": 7.1701264,
   "returnOnEquity": 0.6046,
   "profitMargins": 0.08342,
-  "dividendYield": 1.25,
+  "dividendYield": 1.2,
   "beta": 0.571,
   "currentPrice": 366.14
  },
@@ -511,11 +511,11 @@
  },
  "MRVL": {
   "shortName": "Marvell Technology, Inc.",
-  "trailingPE": 101.01257,
+  "trailingPE": 100.38125,
   "forwardPE": 18.533585,
   "returnOnEquity": 0.08645,
   "profitMargins": 0.13595,
-  "dividendYield": 0.14,
+  "dividendYield": 0.15,
   "beta": 2.396,
   "currentPrice": 160.61
  },
@@ -525,7 +525,7 @@
   "forwardPE": 3.6948864,
   "returnOnEquity": 1.04476,
   "profitMargins": 0.69306,
-  "dividendYield": 0.07,
+  "dividendYield": 0.08,
   "beta": 2.46,
   "currentPrice": 760.19
  },
@@ -535,7 +535,7 @@
   "forwardPE": 26.88081,
   "returnOnEquity": 0.19188999,
   "profitMargins": 0.063930005,
-  "dividendYield": 4.82,
+  "dividendYield": 4.93,
   "beta": 1.031,
   "currentPrice": 33.29
  },
@@ -545,7 +545,7 @@
   "forwardPE": 11.399102,
   "returnOnEquity": 0.17583,
   "profitMargins": 0.092609994,
-  "dividendYield": 0.91,
+  "dividendYield": 0.84,
   "beta": 1.817,
   "currentPrice": 275.76
  },
@@ -555,7 +555,7 @@
   "forwardPE": 37.803333,
   "returnOnEquity": 0.03479,
   "profitMargins": 0.21809,
-  "dividendYield": 5.62,
+  "dividendYield": 5.5,
   "beta": 0.624,
   "currentPrice": 59.93
  },
@@ -565,7 +565,7 @@
   "forwardPE": 17.736227,
   "returnOnEquity": 0.48114,
   "profitMargins": 0.27158,
-  "dividendYield": 4.43,
+  "dividendYield": 4.22,
   "beta": 0.777,
   "currentPrice": 112.92
  },
@@ -575,7 +575,7 @@
   "forwardPE": 9.276592,
   "returnOnEquity": 0.04468,
   "profitMargins": 0.06339,
-  "dividendYield": 6.61,
+  "dividendYield": 6.44,
   "beta": 0.312,
   "currentPrice": 26.71
  },
@@ -585,7 +585,7 @@
   "forwardPE": 23.724102,
   "returnOnEquity": 0.29609,
   "profitMargins": 0.18229,
-  "dividendYield": 2.53,
+  "dividendYield": 2.47,
   "beta": 0.334,
   "currentPrice": 176.49
  },
@@ -595,7 +595,7 @@
   "forwardPE": 14.461461,
   "returnOnEquity": 0.33238998,
   "profitMargins": 0.12674,
-  "dividendYield": 6.16,
+  "dividendYield": 6.03,
   "beta": 0.206,
   "currentPrice": 230.46
  },
@@ -605,7 +605,7 @@
   "forwardPE": 8.913303,
   "returnOnEquity": 0.39835998,
   "profitMargins": 0.07477,
-  "dividendYield": 2.2,
+  "dividendYield": 2.1,
   "beta": 0.717,
   "currentPrice": 252.81
  },
@@ -635,7 +635,7 @@
   "forwardPE": 28.83594,
   "returnOnEquity": 0.07666,
   "profitMargins": 0.30616,
-  "dividendYield": 4.38,
+  "dividendYield": 4.35,
   "beta": 0.81,
   "currentPrice": 73.57
  },
@@ -645,7 +645,7 @@
   "forwardPE": 8.602324,
   "returnOnEquity": 0.1238,
   "profitMargins": 0.31288,
-  "dividendYield": 5.02,
+  "dividendYield": 4.89,
   "beta": 1.02,
   "currentPrice": 24.55
  },
@@ -655,7 +655,7 @@
   "forwardPE": 31.05993,
   "returnOnEquity": 0.1848,
   "profitMargins": 0.12919,
-  "dividendYield": 1.11,
+  "dividendYield": 1.08,
   "beta": 0.313,
   "currentPrice": 248.44
  },
@@ -665,7 +665,7 @@
   "forwardPE": 15.344158,
   "returnOnEquity": 0.1166,
   "profitMargins": 0.08396,
-  "dividendYield": 2.72,
+  "dividendYield": 2.51,
   "beta": 0.814,
   "currentPrice": 47.03
  },
@@ -675,7 +675,7 @@
   "forwardPE": 16.935946,
   "returnOnEquity": 0.17323999,
   "profitMargins": 0.19207,
-  "dividendYield": 2.97,
+  "dividendYield": 2.86,
   "beta": 0.737,
   "currentPrice": 352.31
  },
@@ -695,7 +695,7 @@
   "forwardPE": 19.05104,
   "returnOnEquity": 0.11897001,
   "profitMargins": 0.16003999,
-  "dividendYield": 3.32,
+  "dividendYield": 3.22,
   "beta": 0.283,
   "currentPrice": 94.38
  },
@@ -705,7 +705,7 @@
   "forwardPE": 32.12931,
   "returnOnEquity": 1.2519699,
   "profitMargins": 0.6309,
-  "dividendYield": 4.15,
+  "dividendYield": 4.11,
   "beta": 1.267,
   "currentPrice": 223.62
  },
@@ -715,7 +715,7 @@
   "forwardPE": 9.332537,
   "returnOnEquity": 0.20812,
   "profitMargins": 0.088190004,
-  "dividendYield": 1.04,
+  "dividendYield": 0.95,
   "beta": 1.476,
   "currentPrice": 222.76
  },
@@ -725,7 +725,7 @@
   "forwardPE": 16.171455,
   "returnOnEquity": 0.29018998,
   "profitMargins": 0.04488,
-  "dividendYield": 2.84,
+  "dividendYield": 2.94,
   "beta": 0.883,
   "currentPrice": 157.95
  },
@@ -735,7 +735,7 @@
   "forwardPE": 26.534836,
   "returnOnEquity": 0.73421997,
   "profitMargins": 0.13455,
-  "dividendYield": 1.67,
+  "dividendYield": 1.58,
   "beta": 0.773,
   "currentPrice": 316.52
  },
@@ -745,7 +745,7 @@
   "forwardPE": 17.762068,
   "returnOnEquity": 0.37347,
   "profitMargins": 0.061300002,
-  "dividendYield": 2.69,
+  "dividendYield": 2.63,
   "beta": 0.427,
   "currentPrice": 36.53
  },
@@ -755,7 +755,7 @@
   "forwardPE": 14.248004,
   "returnOnEquity": 0.28645,
   "profitMargins": 0.0484,
-  "dividendYield": 6.01,
+  "dividendYield": 5.7,
   "beta": 0.917,
   "currentPrice": 115.13
  },
@@ -775,7 +775,7 @@
   "forwardPE": 7.1358705,
   "returnOnEquity": 0.46872002,
   "profitMargins": 0.08834,
-  "dividendYield": 1.38,
+  "dividendYield": 1.31,
   "beta": 0.608,
   "currentPrice": 365.52
  },
@@ -795,7 +795,7 @@
   "forwardPE": 19.490044,
   "returnOnEquity": 0.12494001,
   "profitMargins": 0.17527,
-  "dividendYield": 3.57,
+  "dividendYield": 3.46,
   "beta": 0.407,
   "currentPrice": 117.86
  },
@@ -805,7 +805,7 @@
   "forwardPE": 27.002613,
   "returnOnEquity": 0.31679,
   "profitMargins": 0.11776,
-  "dividendYield": 1.61,
+  "dividendYield": 1.57,
   "beta": 0.367,
   "currentPrice": 241.52
  },
@@ -815,7 +815,7 @@
   "forwardPE": 13.235961,
   "returnOnEquity": 0.57626,
   "profitMargins": 0.26406,
-  "dividendYield": 2.8,
+  "dividendYield": 2.61,
   "beta": 0.658,
   "currentPrice": 84.35
  }
