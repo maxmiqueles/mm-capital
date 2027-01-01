@@ -1,13 +1,13 @@
 {
  "AFL": {
   "shortName": "AFLAC Incorporated",
-  "trailingPE": 17.037956,
-  "forwardPE": 15.067093,
+  "trailingPE": 17.035038,
+  "forwardPE": 15.064511,
   "returnOnEquity": 0.12165,
   "profitMargins": 0.21240999,
-  "dividendYield": 2.18,
+  "dividendYield": 2.19,
   "beta": 0.54,
-  "currentPrice": 116.71
+  "currentPrice": 116.69
  },
  "AGUAS-A.SN": {
   "shortName": "AGUAS ANDINAS S.A., SERIE A",
@@ -21,53 +21,53 @@
  },
  "APA": {
   "shortName": "APA Corporation",
-  "trailingPE": 6.98374,
-  "forwardPE": 7.5921087,
+  "trailingPE": 6.736177,
+  "forwardPE": 7.537311,
   "returnOnEquity": 0.33321998,
   "profitMargins": 0.23492001,
-  "dividendYield": 2.32,
+  "dividendYield": 2.33,
   "beta": 0.324,
-  "currentPrice": 42.95
+  "currentPrice": 42.64
  },
  "ARES": {
   "shortName": "Ares Management Corporation",
-  "trailingPE": 104.34426,
-  "forwardPE": 18.21452,
+  "trailingPE": 103.491806,
+  "forwardPE": 18.065712,
   "returnOnEquity": 0.11063,
   "profitMargins": 0.086899996,
-  "dividendYield": 4.12,
+  "dividendYield": 4.24,
   "beta": 1.466,
-  "currentPrice": 127.3
+  "currentPrice": 126.26
  },
  "ATO": {
   "shortName": "Atmos Energy Corporation",
-  "trailingPE": 19.38516,
-  "forwardPE": 16.721514,
+  "trailingPE": 19.247059,
+  "forwardPE": 16.625021,
   "returnOnEquity": 0.098409995,
   "profitMargins": 0.28643999,
-  "dividendYield": 2.46,
+  "dividendYield": 2.49,
   "beta": 0.546,
-  "currentPrice": 164.58
+  "currentPrice": 163.6
  },
  "BBY": {
   "shortName": "Best Buy Co., Inc.",
-  "trailingPE": 13.425107,
-  "forwardPE": 12.754435,
+  "trailingPE": 13.329529,
+  "forwardPE": 12.663631,
   "returnOnEquity": 0.50476,
   "profitMargins": 0.03472,
-  "dividendYield": 4.04,
+  "dividendYield": 4.08,
   "beta": 1.168,
-  "currentPrice": 94.11
+  "currentPrice": 93.44
  },
  "BE": {
   "shortName": "Bloom Energy Corporation",
-  "trailingPE": 129.85185,
-  "forwardPE": 39.0653,
+  "trailingPE": 126.87654,
+  "forwardPE": 38.170193,
   "returnOnEquity": 0.39609,
   "profitMargins": 0.13533,
   "dividendYield": 0.0,
   "beta": 3.616,
-  "currentPrice": 210.36
+  "currentPrice": 205.54
  },
  "BESALCO.SN": {
   "shortName": "BESALCO S.A.",
@@ -81,13 +81,13 @@
  },
  "BRK-B": {
   "shortName": "Berkshire Hathaway Inc. New",
-  "trailingPE": 16.550797,
-  "forwardPE": 25.91795,
+  "trailingPE": 16.429052,
+  "forwardPE": 25.727299,
   "returnOnEquity": 0.10574,
   "profitMargins": 0.19497,
   "dividendYield": 0.0,
   "beta": 0.549,
-  "currentPrice": 591.36
+  "currentPrice": 587.01
  },
  "BSANTANDER.SN": {
   "shortName": "BANCO SANTANDER-CHILE",
@@ -101,53 +101,53 @@
  },
  "BX": {
   "shortName": "Blackstone Inc.",
-  "trailingPE": 25.26058,
-  "forwardPE": 15.410096,
+  "trailingPE": 24.819601,
+  "forwardPE": 15.141901,
   "returnOnEquity": 0.32381,
   "profitMargins": 0.22993,
-  "dividendYield": 4.39,
+  "dividendYield": 4.46,
   "beta": 1.505,
-  "currentPrice": 113.42
+  "currentPrice": 111.44
  },
  "CB": {
   "shortName": "Chubb Limited",
-  "trailingPE": 12.704221,
-  "forwardPE": 12.35771,
+  "trailingPE": 12.749386,
+  "forwardPE": 12.333761,
   "returnOnEquity": 0.1425,
   "profitMargins": 0.18127,
   "dividendYield": 1.12,
   "beta": 0.275,
-  "currentPrice": 364.23
+  "currentPrice": 363.74
  },
  "CMCSA": {
   "shortName": "Comcast Corporation",
-  "trailingPE": 8.661392,
-  "forwardPE": 7.746168,
+  "trailingPE": 8.631329,
+  "forwardPE": 7.719281,
   "returnOnEquity": 0.11432,
   "profitMargins": 0.092,
-  "dividendYield": 4.8,
+  "dividendYield": 4.82,
   "beta": 0.66,
-  "currentPrice": 27.37
+  "currentPrice": 27.275
  },
  "CME": {
   "shortName": "CME Group Inc.",
-  "trailingPE": 26.10467,
-  "forwardPE": 24.48285,
+  "trailingPE": 26.540983,
+  "forwardPE": 24.45538,
   "returnOnEquity": 0.16131,
   "profitMargins": 0.63482,
-  "dividendYield": 1.61,
+  "dividendYield": 1.6,
   "beta": 0.168,
-  "currentPrice": 324.22
+  "currentPrice": 323.8
  },
  "CNC": {
   "shortName": "Centene Corporation",
-  "trailingPE": 22.068727,
-  "forwardPE": 11.527967,
+  "trailingPE": 22.109964,
+  "forwardPE": 11.549508,
   "returnOnEquity": 0.067389995,
   "profitMargins": 0.008090001,
   "dividendYield": 0.0,
   "beta": 1.077,
-  "currentPrice": 64.22
+  "currentPrice": 64.34
  },
  "COPEC.SN": {
   "shortName": "EMPRESAS COPEC S.A.",
@@ -161,53 +161,53 @@
  },
  "COST": {
   "shortName": "Costco Wholesale Corporation",
-  "trailingPE": 48.076183,
-  "forwardPE": 42.04508,
+  "trailingPE": 46.978107,
+  "forwardPE": 41.94693,
   "returnOnEquity": 0.35958,
   "profitMargins": 0.03125,
   "dividendYield": 0.56,
   "beta": 0.823,
-  "currentPrice": 1053.83
+  "currentPrice": 1051.37
  },
  "CRL": {
   "shortName": "Charles River Laboratories Inte",
-  "trailingPE": 391.88043,
-  "forwardPE": 27.798103,
+  "trailingPE": 389.77173,
+  "forwardPE": 27.608608,
   "returnOnEquity": 0.0126600005,
   "profitMargins": 0.01011,
   "dividendYield": 0.0,
   "beta": 1.334,
-  "currentPrice": 360.53
+  "currentPrice": 358.59
  },
  "DELL": {
   "shortName": "Dell Technologies Inc.",
-  "trailingPE": 15.1500845,
-  "forwardPE": 10.287984,
+  "trailingPE": 15.075886,
+  "forwardPE": 10.237598,
   "returnOnEquity": null,
   "profitMargins": 0.08655,
-  "dividendYield": 0.71,
+  "dividendYield": 0.7,
   "beta": 1.509,
-  "currentPrice": 359.36
+  "currentPrice": 357.6
  },
  "DRI": {
   "shortName": "Darden Restaurants, Inc.",
-  "trailingPE": 23.535545,
-  "forwardPE": 19.852058,
+  "trailingPE": 23.766018,
+  "forwardPE": 19.68732,
   "returnOnEquity": 0.59037,
   "profitMargins": 0.08823,
-  "dividendYield": 2.62,
+  "dividendYield": 2.61,
   "beta": 0.592,
-  "currentPrice": 248.3
+  "currentPrice": 244.79
  },
  "DUK": {
   "shortName": "Duke Energy Corporation (Holdin",
-  "trailingPE": 18.739386,
-  "forwardPE": 17.832138,
+  "trailingPE": 18.63343,
+  "forwardPE": 17.705353,
   "returnOnEquity": 0.10099,
   "profitMargins": 0.16158001,
-  "dividendYield": 3.37,
+  "dividendYield": 3.39,
   "beta": 0.296,
-  "currentPrice": 127.99
+  "currentPrice": 127.08
  },
  "ECL.SN": {
   "shortName": "ENGIE ENERGIA CHILE S.A.",
@@ -221,17 +221,17 @@
  },
  "EIX": {
   "shortName": "Edison International",
-  "trailingPE": 6.837234,
-  "forwardPE": 9.902805,
+  "trailingPE": 6.8012753,
+  "forwardPE": 9.861204,
   "returnOnEquity": 0.18756,
   "profitMargins": 0.19597,
-  "dividendYield": 5.73,
+  "dividendYield": 5.79,
   "beta": 0.522,
-  "currentPrice": 64.27
+  "currentPrice": 64.0
  },
  "ENELCHILE.SN": {
   "shortName": "ENEL CHILE S.A.",
-  "trailingPE": 11.056803,
+  "trailingPE": 11.130319,
   "forwardPE": 16.284046,
   "returnOnEquity": 0.11054,
   "profitMargins": 0.1297,
@@ -241,107 +241,107 @@
  },
  "EVRG": {
   "shortName": "Evergy, Inc.",
-  "trailingPE": 18.554565,
-  "forwardPE": 18.201084,
+  "trailingPE": 18.389755,
+  "forwardPE": 18.039413,
   "returnOnEquity": 0.10058,
   "profitMargins": 0.16670999,
-  "dividendYield": 3.43,
+  "dividendYield": 3.47,
   "beta": 0.461,
-  "currentPrice": 83.31
+  "currentPrice": 82.57
  },
  "EXR": {
   "shortName": "Extra Space Storage Inc",
-  "trailingPE": 31.853659,
-  "forwardPE": 31.723671,
+  "trailingPE": 31.406504,
+  "forwardPE": 31.278341,
   "returnOnEquity": 0.07705,
   "profitMargins": 0.2953,
-  "dividendYield": 4.08,
+  "dividendYield": 4.13,
   "beta": 1.055,
-  "currentPrice": 156.72
+  "currentPrice": 154.52
  },
  "FCX": {
   "shortName": "Freeport-McMoRan, Inc.",
-  "trailingPE": 21.021008,
-  "forwardPE": 12.306807,
+  "trailingPE": 23.65546,
+  "forwardPE": 13.849155,
   "returnOnEquity": 0.15719,
   "profitMargins": 0.13029,
-  "dividendYield": 1.18,
+  "dividendYield": 1.2,
   "beta": 1.424,
-  "currentPrice": 50.03
+  "currentPrice": 56.3
  },
  "FE": {
   "shortName": "FirstEnergy Corp.",
-  "trailingPE": 21.913044,
-  "forwardPE": 15.367415,
+  "trailingPE": 21.700483,
+  "forwardPE": 15.2183485,
   "returnOnEquity": 0.10041001,
   "profitMargins": 0.07485,
-  "dividendYield": 4.05,
+  "dividendYield": 4.1,
   "beta": 0.37,
-  "currentPrice": 45.36
+  "currentPrice": 44.92
  },
  "FIX": {
   "shortName": "Comfort Systems USA, Inc.",
-  "trailingPE": 25.367819,
-  "forwardPE": 17.448832,
+  "trailingPE": 24.933218,
+  "forwardPE": 17.171715,
   "returnOnEquity": 0.58608,
   "profitMargins": 0.1301,
   "dividendYield": 0.34,
   "beta": 1.66,
-  "currentPrice": 1174.53
+  "currentPrice": 1153.66
  },
  "FRT": {
   "shortName": "Federal Realty Investment Trust",
-  "trailingPE": 21.882,
-  "forwardPE": 34.35618,
+  "trailingPE": 21.532001,
+  "forwardPE": 33.806656,
   "returnOnEquity": 0.12941,
   "profitMargins": 0.32588002,
-  "dividendYield": 4.19,
+  "dividendYield": 4.24,
   "beta": 0.932,
-  "currentPrice": 109.41
+  "currentPrice": 107.66
  },
  "GEV": {
   "shortName": "GE Vernova Inc.",
-  "trailingPE": 21.187975,
-  "forwardPE": 30.426678,
+  "trailingPE": 20.915726,
+  "forwardPE": 30.035719,
   "returnOnEquity": 0.93035007,
   "profitMargins": 0.23542,
-  "dividendYield": 0.49,
+  "dividendYield": 0.5,
   "beta": 1.189,
-  "currentPrice": 807.05
+  "currentPrice": 796.68
  },
  "GRMN": {
   "shortName": "Garmin Ltd.",
-  "trailingPE": 27.648417,
-  "forwardPE": 25.105612,
+  "trailingPE": 27.426514,
+  "forwardPE": 24.904118,
   "returnOnEquity": 0.22379999,
   "profitMargins": 0.25579,
-  "dividendYield": 1.47,
+  "dividendYield": 1.46,
   "beta": 0.873,
-  "currentPrice": 287.82
+  "currentPrice": 285.51
  },
  "HIG": {
   "shortName": "The Hartford Insurance Group, I",
-  "trailingPE": 8.639543,
-  "forwardPE": 9.492979,
+  "trailingPE": 8.577643,
+  "forwardPE": 9.466423,
   "returnOnEquity": 0.23251,
   "profitMargins": 0.15574999,
-  "dividendYield": 2.07,
+  "dividendYield": 2.09,
   "beta": 0.452,
-  "currentPrice": 128.47
+  "currentPrice": 128.15
  },
  "HSY": {
   "shortName": "The Hershey Company",
-  "trailingPE": 19.88009,
-  "forwardPE": 18.602417,
+  "trailingPE": 19.952488,
+  "forwardPE": 18.67293,
   "returnOnEquity": 0.37999,
   "profitMargins": 0.14632,
-  "dividendYield": 3.24,
+  "dividendYield": 3.3,
   "beta": 0.042,
-  "currentPrice": 175.74
+  "currentPrice": 176.38
  },
  "ILC.SN": {
   "shortName": "INVERSIONES LA CONSTRUCCION S.A",
-  "trailingPE": 10.709462,
+  "trailingPE": 10.709419,
   "forwardPE": 20.169333,
   "returnOnEquity": 0.25261,
   "profitMargins": 0.07492,
@@ -351,23 +351,23 @@
  },
  "ILMN": {
   "shortName": "Illumina, Inc.",
-  "trailingPE": 40.14802,
-  "forwardPE": 37.651913,
+  "trailingPE": 40.019794,
+  "forwardPE": 37.607475,
   "returnOnEquity": 0.32391998,
   "profitMargins": 0.19718,
   "dividendYield": 0.0,
   "beta": 1.465,
-  "currentPrice": 233.26
+  "currentPrice": 232.515
  },
  "INVH": {
   "shortName": "Invitation Homes Inc.",
-  "trailingPE": 23.929825,
-  "forwardPE": 39.85391,
+  "trailingPE": 23.622808,
+  "forwardPE": 39.342587,
   "returnOnEquity": 0.07395,
   "profitMargins": 0.23887,
-  "dividendYield": 4.5,
+  "dividendYield": 4.55,
   "beta": 0.786,
-  "currentPrice": 27.28
+  "currentPrice": 26.93
  },
  "ITAUCL.SN": {
   "shortName": "BANCO ITAU CHILE",
@@ -381,243 +381,243 @@
  },
  "JNJ": {
   "shortName": "Johnson & Johnson",
-  "trailingPE": 39.139603,
-  "forwardPE": 22.937101,
+  "trailingPE": 39.01214,
+  "forwardPE": 22.862402,
   "returnOnEquity": 0.20018,
   "profitMargins": 0.16203,
-  "dividendYield": 2.06,
+  "dividendYield": 2.08,
   "beta": 0.204,
-  "currentPrice": 257.93
+  "currentPrice": 257.09
  },
  "KIM": {
   "shortName": "Kimco Realty Corporation (HC)",
-  "trailingPE": 23.186914,
-  "forwardPE": 28.113314,
+  "trailingPE": 22.831776,
+  "forwardPE": 27.68272,
   "returnOnEquity": 0.07196,
   "profitMargins": 0.34058997,
-  "dividendYield": 4.45,
+  "dividendYield": 4.51,
   "beta": 0.906,
-  "currentPrice": 24.81
+  "currentPrice": 24.43
  },
  "KO": {
   "shortName": "Coca-Cola Company (The)",
-  "trailingPE": 27.59824,
-  "forwardPE": 26.632595,
+  "trailingPE": 27.343107,
+  "forwardPE": 26.386389,
   "returnOnEquity": 0.40592998,
   "profitMargins": 0.28654,
-  "dividendYield": 2.24,
+  "dividendYield": 2.25,
   "beta": 0.262,
-  "currentPrice": 94.11
+  "currentPrice": 93.24
  },
  "L": {
   "shortName": "Loews Corporation",
-  "trailingPE": 14.616874,
-  "forwardPE": 36.44138,
+  "trailingPE": 14.57953,
+  "forwardPE": 36.348274,
   "returnOnEquity": 0.082100004,
   "profitMargins": 0.07928,
   "dividendYield": 0.24,
   "beta": 0.487,
-  "currentPrice": 105.68
+  "currentPrice": 105.41
  },
  "LEN": {
   "shortName": "Lennar Corporation",
-  "trailingPE": 11.570611,
-  "forwardPE": 11.974783,
+  "trailingPE": 17.598837,
+  "forwardPE": 8.547564,
   "returnOnEquity": 0.03853,
   "profitMargins": 0.0275,
-  "dividendYield": 3.16,
+  "dividendYield": 3.3,
   "beta": 1.381,
-  "currentPrice": 60.63
+  "currentPrice": 60.54
  },
  "LIN": {
   "shortName": "Linde plc",
-  "trailingPE": 33.728848,
-  "forwardPE": 25.889475,
+  "trailingPE": 33.142097,
+  "forwardPE": 25.523842,
   "returnOnEquity": 0.17723,
   "profitMargins": 0.19336,
-  "dividendYield": 1.25,
+  "dividendYield": 1.26,
   "beta": 0.663,
-  "currentPrice": 506.27
+  "currentPrice": 499.12
  },
  "LITE": {
   "shortName": "Lumentum Holdings Inc.",
   "trailingPE": null,
-  "forwardPE": 15.447794,
+  "forwardPE": 15.099802,
   "returnOnEquity": -2.45788,
   "profitMargins": -1.75777,
   "dividendYield": 0.0,
   "beta": 1.759,
-  "currentPrice": 620.41
+  "currentPrice": 605.44
  },
  "LYB": {
   "shortName": "LyondellBasell Industries NV",
-  "trailingPE": 11.368038,
-  "forwardPE": 7.45881,
+  "trailingPE": 11.4842615,
+  "forwardPE": 7.8628817,
   "returnOnEquity": 0.12182,
   "profitMargins": 0.040510003,
-  "dividendYield": 5.7,
+  "dividendYield": 5.88,
   "beta": 0.371,
-  "currentPrice": 46.95
+  "currentPrice": 47.43
  },
  "MAA": {
   "shortName": "Mid-America Apartment Communiti",
-  "trailingPE": 36.336365,
-  "forwardPE": 36.56272,
+  "trailingPE": 35.88182,
+  "forwardPE": 36.105343,
   "returnOnEquity": 0.069070004,
   "profitMargins": 0.17427,
-  "dividendYield": 5.03,
+  "dividendYield": 5.12,
   "beta": 0.696,
-  "currentPrice": 119.91
+  "currentPrice": 118.41
  },
  "MCD": {
   "shortName": "McDonald's Corporation",
-  "trailingPE": 22.841772,
-  "forwardPE": 21.192326,
+  "trailingPE": 22.828321,
+  "forwardPE": 21.179846,
   "returnOnEquity": null,
   "profitMargins": 0.32377,
-  "dividendYield": 2.66,
+  "dividendYield": 2.67,
   "beta": 0.399,
-  "currentPrice": 288.72
+  "currentPrice": 288.55
  },
  "MKC": {
   "shortName": "McCormick & Company, Incorporat",
-  "trailingPE": 8.439421,
-  "forwardPE": 14.521342,
+  "trailingPE": 8.450271,
+  "forwardPE": 14.540011,
   "returnOnEquity": 0.22623,
   "profitMargins": 0.19393,
-  "dividendYield": 4.28,
+  "dividendYield": 4.37,
   "beta": 0.652,
-  "currentPrice": 46.67
+  "currentPrice": 46.73
  },
  "MPC": {
   "shortName": "Marathon Petroleum Corporation",
-  "trailingPE": 7.452546,
-  "forwardPE": 7.286294,
+  "trailingPE": 7.511789,
+  "forwardPE": 7.3442154,
   "returnOnEquity": 0.6046,
   "profitMargins": 0.08342,
   "dividendYield": 1.17,
   "beta": 0.571,
-  "currentPrice": 376.13
+  "currentPrice": 379.12
  },
  "MRNA": {
   "shortName": "Moderna, Inc.",
   "trailingPE": null,
-  "forwardPE": -62.042675,
+  "forwardPE": -62.706245,
   "returnOnEquity": -0.34502,
   "profitMargins": -1.10455,
   "dividendYield": 0.0,
   "beta": 1.123,
-  "currentPrice": 259.88
+  "currentPrice": 255.01
  },
  "MRVL": {
   "shortName": "Marvell Technology, Inc.",
-  "trailingPE": 98.725006,
-  "forwardPE": 18.254223,
+  "trailingPE": 97.212494,
+  "forwardPE": 17.948532,
   "returnOnEquity": 0.08645,
   "profitMargins": 0.13595,
   "dividendYield": 0.15,
   "beta": 2.396,
-  "currentPrice": 157.96
+  "currentPrice": 155.54
  },
  "MU": {
   "shortName": "Micron Technology, Inc.",
-  "trailingPE": 6.2982135,
-  "forwardPE": 3.3636773,
+  "trailingPE": 6.1341333,
+  "forwardPE": 3.2688854,
   "returnOnEquity": 1.04476,
   "profitMargins": 0.69306,
-  "dividendYield": 0.08,
+  "dividendYield": 0.09,
   "beta": 2.46,
-  "currentPrice": 698.22
+  "currentPrice": 680.03
  },
  "NKE": {
   "shortName": "Nike, Inc.",
-  "trailingPE": 18.241573,
-  "forwardPE": 25.330183,
+  "trailingPE": 16.984293,
+  "forwardPE": 26.194454,
   "returnOnEquity": 0.19188999,
   "profitMargins": 0.063930005,
-  "dividendYield": 4.91,
+  "dividendYield": 5.05,
   "beta": 1.031,
-  "currentPrice": 32.47
+  "currentPrice": 32.44
  },
  "NUE": {
   "shortName": "Nucor Corporation",
-  "trailingPE": 17.71656,
-  "forwardPE": 11.051144,
+  "trailingPE": 17.629988,
+  "forwardPE": 11.325109,
   "returnOnEquity": 0.17583,
   "profitMargins": 0.092609994,
-  "dividendYield": 0.82,
+  "dividendYield": 0.83,
   "beta": 1.817,
-  "currentPrice": 278.15
+  "currentPrice": 273.97
  },
  "O": {
   "shortName": "Realty Income Corporation",
-  "trailingPE": 40.349316,
-  "forwardPE": 37.932545,
+  "trailingPE": 39.506847,
+  "forwardPE": 35.63111,
   "returnOnEquity": 0.03479,
   "profitMargins": 0.21809,
-  "dividendYield": 5.52,
+  "dividendYield": 5.59,
   "beta": 0.624,
-  "currentPrice": 58.91
+  "currentPrice": 57.68
  },
  "PAYX": {
   "shortName": "Paychex, Inc.",
-  "trailingPE": 22.588934,
-  "forwardPE": 17.952534,
+  "trailingPE": 22.505928,
+  "forwardPE": 17.886564,
   "returnOnEquity": 0.48114,
   "profitMargins": 0.27158,
-  "dividendYield": 4.17,
+  "dividendYield": 4.16,
   "beta": 0.777,
-  "currentPrice": 114.3
+  "currentPrice": 113.88
  },
  "PFE": {
   "shortName": "Pfizer, Inc.",
-  "trailingPE": 38.47826,
-  "forwardPE": 9.017424,
+  "trailingPE": 37.728573,
+  "forwardPE": 9.1723995,
   "returnOnEquity": 0.04468,
   "profitMargins": 0.06339,
-  "dividendYield": 6.45,
+  "dividendYield": 6.48,
   "beta": 0.312,
-  "currentPrice": 26.55
+  "currentPrice": 26.41
  },
  "PG": {
   "shortName": "Procter & Gamble Company (The)",
-  "trailingPE": 26.18223,
-  "forwardPE": 23.369228,
+  "trailingPE": 25.998495,
+  "forwardPE": 23.205235,
   "returnOnEquity": 0.29609,
   "profitMargins": 0.18229,
-  "dividendYield": 2.48,
+  "dividendYield": 2.5,
   "beta": 0.334,
-  "currentPrice": 173.85
+  "currentPrice": 172.63
  },
  "PGR": {
   "shortName": "Progressive Corporation (The)",
-  "trailingPE": 11.675063,
-  "forwardPE": 14.542409,
+  "trailingPE": 11.595969,
+  "forwardPE": 14.44389,
   "returnOnEquity": 0.33238998,
   "profitMargins": 0.12674,
-  "dividendYield": 5.98,
+  "dividendYield": 6.0,
   "beta": 0.206,
-  "currentPrice": 231.75
+  "currentPrice": 230.18
  },
  "PSX": {
   "shortName": "Phillips 66",
-  "trailingPE": 8.091447,
-  "forwardPE": 9.172177,
+  "trailingPE": 8.347659,
+  "forwardPE": 9.177114,
   "returnOnEquity": 0.39835998,
   "profitMargins": 0.07477,
-  "dividendYield": 2.03,
+  "dividendYield": 2.05,
   "beta": 0.717,
-  "currentPrice": 260.14
+  "currentPrice": 260.28
  },
  "PWR": {
   "shortName": "Quanta Services, Inc.",
-  "trailingPE": 60.564705,
-  "forwardPE": 30.807772,
+  "trailingPE": 59.665157,
+  "forwardPE": 30.237432,
   "returnOnEquity": 0.18023,
   "profitMargins": 0.04512,
   "dividendYield": 0.08,
   "beta": 1.292,
-  "currentPrice": 669.24
+  "currentPrice": 659.3
  },
  "QUINENCO.SN": {
   "shortName": "QUINENCO S.A.",
@@ -631,133 +631,133 @@
  },
  "REG": {
   "shortName": "Regency Centers Corporation",
-  "trailingPE": 26.046595,
-  "forwardPE": 28.483181,
+  "trailingPE": 25.77061,
+  "forwardPE": 28.18138,
   "returnOnEquity": 0.07666,
   "profitMargins": 0.30616,
-  "dividendYield": 4.33,
+  "dividendYield": 4.4,
   "beta": 0.81,
-  "currentPrice": 72.67
+  "currentPrice": 71.9
  },
  "RF": {
   "shortName": "Regions Financial Corporation",
-  "trailingPE": 9.466666,
-  "forwardPE": 8.45866,
+  "trailingPE": 9.427451,
+  "forwardPE": 8.42362,
   "returnOnEquity": 0.1238,
   "profitMargins": 0.31288,
-  "dividendYield": 4.9,
+  "dividendYield": 4.97,
   "beta": 1.02,
-  "currentPrice": 24.14
+  "currentPrice": 24.04
  },
  "RSG": {
   "shortName": "Republic Services, Inc.",
-  "trailingPE": 34.786705,
-  "forwardPE": 31.39347,
+  "trailingPE": 34.632965,
+  "forwardPE": 31.245314,
   "returnOnEquity": 0.1848,
   "profitMargins": 0.12919,
-  "dividendYield": 1.06,
+  "dividendYield": 1.07,
   "beta": 0.313,
-  "currentPrice": 251.16
+  "currentPrice": 250.05
  },
  "SLB": {
   "shortName": "SLB Limited",
-  "trailingPE": 22.849516,
-  "forwardPE": 15.291602,
+  "trailingPE": 21.901407,
+  "forwardPE": 15.220179,
   "returnOnEquity": 0.1166,
   "profitMargins": 0.08396,
-  "dividendYield": 2.48,
+  "dividendYield": 2.51,
   "beta": 0.814,
-  "currentPrice": 47.07
+  "currentPrice": 46.65
  },
  "SNA": {
   "shortName": "Snap-On Incorporated",
-  "trailingPE": 17.93663,
-  "forwardPE": 16.725918,
+  "trailingPE": 17.722023,
+  "forwardPE": 16.518688,
   "returnOnEquity": 0.17323999,
   "profitMargins": 0.19207,
-  "dividendYield": 2.85,
+  "dividendYield": 2.89,
   "beta": 0.737,
-  "currentPrice": 348.15
+  "currentPrice": 343.63
  },
  "SNDK": {
   "shortName": "Sandisk Corporation",
-  "trailingPE": 5.7224083,
-  "forwardPE": 2.4223154,
+  "trailingPE": 5.3561378,
+  "forwardPE": 2.371915,
   "returnOnEquity": 1.41174,
   "profitMargins": 0.67039,
   "dividendYield": 0.0,
   "beta": null,
-  "currentPrice": 85.55
+  "currentPrice": 83.77
  },
  "SO": {
   "shortName": "Southern Company (The)",
-  "trailingPE": 21.490782,
-  "forwardPE": 18.82698,
+  "trailingPE": 21.148401,
+  "forwardPE": 18.697794,
   "returnOnEquity": 0.11897001,
   "profitMargins": 0.16003999,
-  "dividendYield": 3.23,
+  "dividendYield": 3.26,
   "beta": 0.283,
-  "currentPrice": 93.27
+  "currentPrice": 92.63
  },
  "SPG": {
   "shortName": "Simon Property Group, Inc.",
-  "trailingPE": 16.028158,
-  "forwardPE": 31.895115,
+  "trailingPE": 15.768952,
+  "forwardPE": 31.379309,
   "returnOnEquity": 1.2519699,
   "profitMargins": 0.6309,
-  "dividendYield": 4.09,
+  "dividendYield": 4.14,
   "beta": 1.267,
-  "currentPrice": 221.99
+  "currentPrice": 218.4
  },
  "STLD": {
   "shortName": "Steel Dynamics, Inc.",
-  "trailingPE": 16.578636,
-  "forwardPE": 9.070895,
+  "trailingPE": 16.415066,
+  "forwardPE": 9.067218,
   "returnOnEquity": 0.20812,
   "profitMargins": 0.088190004,
-  "dividendYield": 0.92,
+  "dividendYield": 0.95,
   "beta": 1.476,
-  "currentPrice": 223.48
+  "currentPrice": 222.26
  },
  "TGT": {
   "shortName": "Target Corporation",
-  "trailingPE": 14.400909,
-  "forwardPE": 16.212543,
+  "trailingPE": 14.586431,
+  "forwardPE": 16.049437,
   "returnOnEquity": 0.29018998,
   "profitMargins": 0.04488,
-  "dividendYield": 2.86,
+  "dividendYield": 2.93,
   "beta": 0.883,
-  "currentPrice": 158.41
+  "currentPrice": 156.95
  },
  "TRGP": {
   "shortName": "Targa Resources, Inc.",
-  "trailingPE": 28.201769,
-  "forwardPE": 25.819141,
+  "trailingPE": 27.549557,
+  "forwardPE": 26.098066,
   "returnOnEquity": 0.73421997,
   "profitMargins": 0.13455,
-  "dividendYield": 1.56,
+  "dividendYield": 1.57,
   "beta": 0.773,
-  "currentPrice": 318.68
+  "currentPrice": 311.31
  },
  "TSCO": {
   "shortName": "Tractor Supply Company",
-  "trailingPE": 19.435484,
-  "forwardPE": 17.577301,
+  "trailingPE": 18.935484,
+  "forwardPE": 17.125105,
   "returnOnEquity": 0.37347,
   "profitMargins": 0.061300002,
-  "dividendYield": 2.62,
+  "dividendYield": 2.66,
   "beta": 0.427,
-  "currentPrice": 36.15
+  "currentPrice": 35.22
  },
  "UPS": {
   "shortName": "United Parcel Service, Inc.",
-  "trailingPE": 22.052023,
-  "forwardPE": 14.16385,
+  "trailingPE": 21.974953,
+  "forwardPE": 14.114348,
   "returnOnEquity": 0.28645,
   "profitMargins": 0.0484,
-  "dividendYield": 5.66,
+  "dividendYield": 5.73,
   "beta": 0.917,
-  "currentPrice": 114.45
+  "currentPrice": 114.05
  },
  "VAPORES.SN": {
   "shortName": "COMPANIA SUD AMERICANA DE VAPOR",
@@ -771,52 +771,52 @@
  },
  "VLO": {
   "shortName": "Valero Energy Corporation",
-  "trailingPE": 8.54533,
-  "forwardPE": 8.499798,
+  "trailingPE": 8.609279,
+  "forwardPE": 7.390249,
   "returnOnEquity": 0.46872002,
   "profitMargins": 0.08834,
-  "dividendYield": 1.27,
+  "dividendYield": 1.28,
   "beta": 0.608,
-  "currentPrice": 375.14
+  "currentPrice": 378.55
  },
  "VTRS": {
   "shortName": "Viatris Inc.",
   "trailingPE": null,
-  "forwardPE": 6.6997685,
+  "forwardPE": 6.6752396,
   "returnOnEquity": -0.04206,
   "profitMargins": -0.04127,
-  "dividendYield": 2.49,
+  "dividendYield": 2.51,
   "beta": 0.842,
-  "currentPrice": 19.12
+  "currentPrice": 19.05
  },
  "WEC": {
   "shortName": "WEC Energy Group, Inc.",
-  "trailingPE": 21.198181,
-  "forwardPE": 19.280027,
+  "trailingPE": 21.09091,
+  "forwardPE": 19.182463,
   "returnOnEquity": 0.12494001,
   "profitMargins": 0.17527,
-  "dividendYield": 3.47,
+  "dividendYield": 3.5,
   "beta": 0.407,
-  "currentPrice": 116.59
+  "currentPrice": 116.0
  },
  "WM": {
   "shortName": "Waste Management, Inc.",
-  "trailingPE": 31.601051,
-  "forwardPE": 26.922115,
+  "trailingPE": 31.523623,
+  "forwardPE": 26.856152,
   "returnOnEquity": 0.31679,
   "profitMargins": 0.11776,
-  "dividendYield": 1.55,
+  "dividendYield": 1.57,
   "beta": 0.367,
-  "currentPrice": 240.8
+  "currentPrice": 240.21
  },
  "ZTS": {
   "shortName": "Zoetis Inc.",
-  "trailingPE": 14.090136,
-  "forwardPE": 13.021017,
+  "trailingPE": 13.969387,
+  "forwardPE": 12.889174,
   "returnOnEquity": 0.57626,
   "profitMargins": 0.26406,
   "dividendYield": 2.66,
   "beta": 0.658,
-  "currentPrice": 82.85
+  "currentPrice": 82.14
  }
 }
